@@ -1,0 +1,13 @@
+# Lokale Zwischenstände
+.cache/
+.wrangler/
+node_modules/
+__pycache__/
+*.zip
+
+# Zugangsdaten
+.env*
+.dev.vars*
+
+# Betriebssystem
+.DS_Store

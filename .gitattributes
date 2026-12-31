@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.woff2 binary
+
+# Generierte Daten: in Diffs und Sprachstatistik ausblenden
+public/catalog.js linguist-generated -diff
+public/en.html linguist-generated
+public/terms.js linguist-generated -diff
+public/previews/*.js linguist-generated -diff
+tools/package-lock.json linguist-generated
