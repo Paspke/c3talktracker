@@ -1,0 +1,5 @@
+*
+!docker/nginx.conf
+!public/
+public/_headers
+**/.DS_Store
