@@ -1,0 +1,17 @@
+# Start und Update: docker compose up -d --build
+# Danach: http://localhost:1337 (anderer Port: PORT=8080 docker compose up -d --build)
+services:
+  c3talktracker:
+    build: .
+    image: c3talktracker
+    container_name: c3talktracker
+    restart: unless-stopped
+    ports:
+      - "${PORT:-1337}:8080"
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
